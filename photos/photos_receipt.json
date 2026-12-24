@@ -1,0 +1,41 @@
+{
+ "slug": "ink-gallery-hurst-tx",
+ "biz": "Ink Gallery",
+ "detail_name": "Aliens Ink Gallery",
+ "matched_name": "Aliens Ink Gallery",
+ "matched_addr": "1101 Melbourne Rd #4003, Hurst, TX 76053",
+ "fid": "0x864e7940c06f1493:0x1621e21878d4c377",
+ "source": "google-maps-listing",
+ "harvested": "2026-12-23T22:28:23-0800",
+ "count": 3,
+ "photos": [
+  {
+   "file": "photo-2.jpg",
+   "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhRb0HV-4lhAwfW3QtT7ZENj0XylCV5rAyGTlCgCIBJzaq-1gikXaYe4DqH0nENwxPegt8kJiwxFdAsfVDTK7Krauhf-qp6tEb3tz4eaJHPjr1nAfi8bWrKZBLEEi-BMbGe4oxmjtwpwcVU=w900-h675-p-k-no",
+   "bytes": 87347,
+   "w": 900,
+   "h": 675,
+   "sha256": "c59540b8d7407ced"
+  },
+  {
+   "file": "photo-3.jpg",
+   "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WjgjAAXHfRY5uNhzk3odcHBCdkcvQSl7-xd6WeQP76Udnq6ZTgRZoufbiCLQs_tsa8gKDP2WDmxIfRTTg3Ytg8jEAnpoJU-l_vlTfHaZv23IPUxnoOy7MSU0YGSJ_WhRULIjdhm5s2KxFnQ=w900-h675-p-k-no",
+   "bytes": 69105,
+   "w": 900,
+   "h": 675,
+   "sha256": "02f1bfa73e524c4d"
+  },
+  {
+   "file": "photo-4.jpg",
+   "url": "https://fortworthreport.org/wp-content/uploads/2026/12/ink_gallery.jpg",
+   "bytes": 148016,
+   "w": 1200,
+   "h": 675,
+   "sha256": "4c5c7aedf4db5021",
+   "source": "press-fortworthreport",
+   "alt": "Ink Gallery storefront at North East Mall \u2014 lit INK GALLERY sign just outside the Primark entrance (press photo, December 2026)"
+  }
+ ],
+ "photos_available_on_listing": 3,
+ "audit_note": "photo-1 dropped 2026-12-23 vision audit: wall art names another business (Shay Diyanond) \u2014 sister-shop interior in family GBP listing; B/C storefront+logo are Ink Gallery own; photo-4 press-sourced same storefront, signage reads INK GALLERY"
+}
