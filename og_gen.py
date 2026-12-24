@@ -76,7 +76,7 @@ center("Thirty years. Third studio. First in the mall.", f_lede, 352, PAPER)
 
 # sub line
 f_sub = font(27)
-center("Opens December 28, 2026  \u2014  1101 Melbourne Rd #4003, Hurst, TX 76053", f_sub, 438, MUTE)
+center("Opens December 28, 2026  \u2014  1101 Melbourne Rd, Hurst, TX 76053", f_sub, 438, MUTE)
 
 # phone bar
 f_phone = font(34, bold=True)
