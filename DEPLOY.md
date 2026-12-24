@@ -1,0 +1,9 @@
+# DEPLOY — ink-gallery-hurst-tx (Ink Gallery, North East Mall, Hurst TX)
+- Railway: ws "Ramon Leon's Projects" · project onsmalltalk-fleet-5 (d26b7ebe-7e42-4325-90b8-0d5a9c8479ff) · service ink-gallery-hurst-tx (9fac85a7-0dfa-417d-95b8-ff5b55e537e6) · env production · service domain ink-gallery-hurst-tx-demo.up.railway.app (id ad0d23fb-9504-42b8-a52a-33565735d7b8)
+- White-label: ink-gallery-hurst-tx.onsmalltalk.com via wildcard-router (map 191 entries, router deploy post-map; subdomain 200 + brand live)
+- GitHub: github.com/gnaritas/ink-gallery-hurst-tx (public) — canonical copy = this dir
+- First deploys: 97209db2 (kick) → bd5f53c6 (facts sweep: stripped unsourced unit #4003; GBP listing names #4003 but press canon stays 'just outside the Primark entrance') → 73532083 (services copy fix) → 9ddcd2b0 (photo gallery inject)
+- Battery: 9 pages 200 · healthz 200 + x-robots-tag · /open 200 image/gif 43B + OPEN log line · POST /contact 303 ×2 (Brevo accepted, 0 MAILERR) · thanks GET 200 · sitemap+robots+og 200
+- _verify.py: PASS 0 fail 0 warn (twice, incl. post-inject) · render sweep 9×2 viewports 18 shots 0 defects (OpenRouter battery 14 CLEAN; 1 flag disproved by nav-rect measurement cy79/cy79/cy79/cy116/cy116; 3 malformed replies adjudicated CLEAN at full-res; DOM gate 0 bleed/0 clip, map container 488/350px, buttons parity)
+- Photos: GBP listing "Aliens Ink Gallery" pid ChIJkxRvwEB5ToYRd8PUeBjiIRY (own-brand alias, same address+phone+pid as press) — harvested 3, vision audit dropped photo-1 (wall art names another business 'Shay Diyanond' — family sister-shop interior), gallery = GBP storefront (lit INK GALLERY sign) + GBP own logo (HURST, TEXAS) + press storefront (Fort Worth Report, hand-written receipt) = 3 live, gph-sec ×2, assets 3/3 200
+- Owner email: Aliensinklakeworth@gmail.com (printed sister-shop contact page, owner tie per Fort Worth Report); alt fortworthtattooshop@gmail.com; registry: 0 rows on either inbox

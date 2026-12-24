@@ -4,3 +4,5 @@ __pycache__/
 *.bak
 sweep_*/
 photos_raw/
+shots/
+contact_sheet/
