@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://ink-gallery-hurst-tx-demo.up.railway.app/sitemap.xml
